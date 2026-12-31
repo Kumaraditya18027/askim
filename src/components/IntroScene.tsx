@@ -376,7 +376,7 @@ export default function IntroScene({ onDone }: Props) {
                     marginBottom: '20px',
                   }}
                 >
-                  Happy Birthday
+                  Aşkım
                 </motion.p>
                 <motion.p
                   animate={{ opacity: [0.4, 1, 0.4] }}
