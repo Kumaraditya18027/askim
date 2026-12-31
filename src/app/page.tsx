@@ -171,7 +171,7 @@ export default function HomePage() {
                   fontWeight: 300, color: '#FFE8E8', letterSpacing: '0.12em', textAlign: 'center',
                   textShadow: '0 0 60px rgba(255,143,163,0.5)', marginBottom: '4px' }}
               >
-                Happy Birthday Aşkım
+                Happy Birthday
               </motion.h1>
 
               <motion.h2
@@ -392,17 +392,6 @@ export default function HomePage() {
                 >
                   Happy Birthday Aşkım
                 </motion.h2>
-                <motion.h1
-                  initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }} transition={{ duration: 1.4, delay: 0.8, ease: [0.16,1,0.3,1] }}
-                  style={{ fontFamily: 'var(--font-dancing)', fontSize: 'clamp(5rem,15vw,11rem)',
-                    background: 'linear-gradient(135deg,#FF8FA3,#FFCBA4,#FF8FA3)',
-                    WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-                    filter: 'drop-shadow(0 0 60px rgba(255,143,163,0.7))',
-                    lineHeight: 1.05, marginBottom: '32px' }}
-                >
-                  Sakshi ♡
-                </motion.h1>
 
                 <motion.div
                   initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
