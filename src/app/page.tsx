@@ -171,7 +171,7 @@ export default function HomePage() {
                   fontWeight: 300, color: '#FFE8E8', letterSpacing: '0.12em', textAlign: 'center',
                   textShadow: '0 0 60px rgba(255,143,163,0.5)', marginBottom: '4px' }}
               >
-                Happy Birthday
+                Happy Birthday Aşkım
               </motion.h1>
 
               <motion.h2
@@ -390,7 +390,7 @@ export default function HomePage() {
                     fontWeight: 300, color: '#FFE8E8', letterSpacing: '0.1em',
                     textShadow: '0 0 80px rgba(255,143,163,0.6)', marginBottom: '4px' }}
                 >
-                  Happy Birthday
+                  Happy Birthday Aşkım
                 </motion.h2>
                 <motion.h1
                   initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }}
